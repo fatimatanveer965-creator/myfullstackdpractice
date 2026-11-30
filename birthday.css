@@ -1,0 +1,81 @@
+
+h1 ,h2,h4{
+    text-shadow: 0px 0px 1px black;
+}
+
+body{
+    text-align: center;
+    font-family: "Happy Monkey", sans-serif;
+    font-style: normal;
+    background: linear-gradient(#a2a2ff,#EFB0C9);
+    color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+}
+#bff-img{
+    width: 130px;
+    height: 120px;
+    border-radius: 50%;
+    border: 6px solid #EFB0C9;
+
+}
+#bday-age{
+    background: #EFB0C9;
+    padding: 5px 10px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    margin-top: 10px;
+    margin: 5px 0 10px 0;
+}
+#bday-date{
+    margin: 0;
+    background: #EFB0C9;
+    padding: 5px 10px;
+    border-radius: 10px;
+}
+#Header{
+    display: flex;
+    flex-direction:column;
+    align-items: center;
+}
+.gift-section{
+    margin-top: 50px;
+}
+.gift-title{
+
+margin-bottom: 10px;
+}
+.gift-img{
+    margin: 0 auto;
+    width: 400px;
+    height: 400px;
+    border: 5px solid white;
+    border-radius: 10px;
+    background-image: url("/Users/fatim/images/pre.jpg.png");
+    background-size: cover;
+}
+#gift-img-happy:hover{
+    background-image: url("/Users/fatim/images/Happy\ Sesame\ Street\ GIF\ by\ Muppet\ Wiki.gif");
+}
+#gift-img-cat:hover{
+    background-image: url("/Users/fatim/images/Cat\ Meme\ GIF.gif");
+}
+#gift-img-genius:hover{
+    background-image: url("/Users/fatim/images/Im\ Smart\ Think\ About\ It\ GIF\ by\ Susanne\ Lamb.gif");
+}
+#gift-img-cheers{
+    height: 200px;
+}
+#gift-img-cheers:hover{
+    background-image: url("/Users/fatim/images/Cheers\ Toast\ To\ That\ GIF\ by\ Gordon\'s\ Gin.gif");
+}
+#footer{
+    font-style: italic;
+    width: 400px;
+    margin: 40px auto 20px;
+}
+a {
+    color: white;
+}

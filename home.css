@@ -1,0 +1,42 @@
+body{
+    margin:0;
+    color:black;
+    text-align: center;
+    font-family: 'DM Sans', system-ui, sans-serif;
+}
+#Town{
+    background-image: url("/Users/fatim/images/Gemini_Generated_Image_h3qnyjh3qnyjh3qn.jfif");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;          /* full screen width */
+
+    height: 300px;            /* full screen height */
+
+    display: flex;            /* center the text in the middle */
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+.activities-grid {
+    display: flex;
+    flex-direction: row;      /* side by side */
+    justify-content: center;  /* or flex-start for left */
+    align-items: flex-start;
+    gap: 40px;
+    padding: 20px;
+}
+
+.activity-card {
+    width: 200px;
+    text-align: center;
+}
+
+.activity-image {
+    width: 130px;
+    height: 130px;            /* same as width = true circle */
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+    margin: 0 auto 16px;      /* centers the circle above the text */
+}
+
